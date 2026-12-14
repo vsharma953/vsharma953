@@ -26,15 +26,6 @@
 - 🎯 Open to **MERN Stack Developer Internships / Fresher Opportunities**
 - 📫 Reach me: **vs77755871@gmail.com**
 
----
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishal-sharma-0539a52b4/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vs77755871@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vsharma953)
-
----
 
 ## 🚀 Who I Am
 
@@ -137,19 +128,7 @@ const VishalSharma = {
 
 ![Streak](https://streak-stats.demolab.com/?user=vsharma953&theme=tokyonight&hide_border=true)
 
-</div>
 
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=vsharma953&theme=nord&no-frame=true&no-bg=true&margin-w=8&column=7)
-
-</div>
-
----
 
 ## 🎯 Currently Working On
 
