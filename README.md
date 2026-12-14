@@ -1,154 +1,123 @@
-&#x20;\<div align="center">
+\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=180&section=header&text=Vishal%20Sharma&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=MERN%20STACK%20DEVELOPER&descSize=18&descColor=38BDF8&descAlignY=70](https://capsule-render.vercel.app/api?type=rect\&color=0B1220\&height=180\&section=header\&text=Vishal%20Sharma\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=40\&desc=MERN%20STACK%20DEVELOPER\&descSize=18\&descColor=38BDF8\&descAlignY=70)" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=00ff9c&height=200&section=header&text=Vishal%20Sharma&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Cyber%20Security&descAlignY=55&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=00ff9c\&height=200\&section=header\&text=Vishal%20Sharma\&fontSize=42\&fontColor=ffffff\&animation=twinkling\&fontAlignY=35\&desc=Cyber%20Security\&descAlignY=55\&descSize=18)" width="100%"/>
 
-# Vishal Sharma
+\# Vishal Sharma
 
-### MERN Stack Developer | Full Stack Web Developer
+\*\*Cyber Security | Ethical Hacking | Blue Team\*\*
 
-Building responsive, modern and user-friendly web applications.
+[![Typing SVG]\([https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=650&lines=Cyber+Security;Ethical+Hacking+Enthusiast;Networking+%7C+Linux+%7C+Web+Security;Learning+%26+Building+Security+Projects)\](https://git.io/typing-svg](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=800\&color=00FF9C\&center=true\&vCenter=true\&width=650\&lines=Cyber+Security;Ethical+Hacking+Enthusiast;Networking+%7C+Linux+%7C+Web+Security;Learning+%26+Building+Security+Projects\)]\(https://git.io/typing-svg))
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=React.js+Developer;Node.js+%7C+Express.js;MongoDB+%7C+JavaScript;Always+Learning+%26+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=500\&lines=React.js+Developer;Node.js+%7C+Express.js;MongoDB+%7C+JavaScript;Always+Learning+%26+Building)" />
-
-\<br/>
-
-\<a href="[https://github.com/vsharma953](https://github.com/vsharma953)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-\<a href="[https://www.linkedin.com/in/vishal-sharma-0539a52b4/](https://www.linkedin.com/in/vishal-sharma-0539a52b4/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
-\<a href="mailto\:vs77755871\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
-
-\<br/>\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=vsharma953&style=flat-square&color=2563EB&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=vsharma953\&style=flat-square\&color=2563EB\&label=PROFILE+VIEWS)" />
+![Open to Work]\([https://img.shields.io/badge/Open%20to%20Work-00ff9c?style=for-the-badge&logo=briefcase&logoColor=black](https://img.shields.io/badge/Open%20to%20Work-00ff9c?style=for-the-badge\&logo=briefcase\&logoColor=black))
+![Profile Views]\([https://komarev.com/ghpvc/?username=vsharma953&color=00ff9c&style=for-the-badge&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=vsharma953\&color=00ff9c\&style=for-the-badge\&label=PROFILE+VIEWS))
+![Followers]\([https://img.shields.io/github/followers/vsharma953?color=00ff9c&style=for-the-badge&label=FOLLOWERS&logo=github](https://img.shields.io/github/followers/vsharma953?color=00ff9c\&style=for-the-badge\&label=FOLLOWERS\&logo=github))
 
 \</div>
 
----
+\---
 
-## 👨‍💻 About Me
+\## 👨‍💻 About Me
 
-- 🎓 BCA Student.
-- 💻 Aspiring MERN Stack Developer.
-- ⚛️ Learning React.js and modern frontend development.
-- 🚀 Exploring Node.js, Express.js and MongoDB.
-- 🔗 Interested in REST API development.
-- 🌱 Passionate about learning new technologies.
-- 🎯 Open to Internship and Fresher Opportunities.
+\- 🎓 BCA Student, passionate about \*\*Cyber Security & Ethical Hacking\*\*
+\- 🔭 Currently learning \*\*Network Security, Web App Security & SOC/Blue Team\*\*
+\- 🛠️ Building projects with \*\*Kali Linux, Nmap, Wireshark, Burp Suite\*\*
+\- 💬 Ask me about \*\*Web Development, Linux & Security Basics\*\*
+\- 🎯 Open to \*\*Cyber Security Internship / Fresher Opportunities\*\*
+\- 📫 Reach me: \*\*vs77755871@gmail.com\*\*
 
----
+\---
 
-## 🛠️ My Tech Stack
+\## 🌐 Socials
 
-**Frontend**
+[![LinkedIn]\()]\([https://www.linkedin.com/in/vishal-sharma-0539a52b4/](https://www.linkedin.com/in/vishal-sharma-0539a52b4/))
+[![Gmail]\()]\(mailto:your-vs7755871@gmail.com)
+[![GitHub]\()]\([https://github.com/vsharma953](https://github.com/vsharma953))
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind\&theme=dark)" />
-\</p>
+\---
 
-**Backend**
+\## 🛡️ Who I Am
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express&theme=dark](https://skillicons.dev/icons?i=nodejs,express\&theme=dark)" />
-\</p>
+\`\`\`typescript
+const VishalSharma = {
+&#x20; title: "Cyber Security",
+&#x20; education: "BCA Student",
 
-**Database**
+&#x20; skills: {
+&#x20;   programming: ["HTML", "CSS", "JavaScript", "ASP.NET", "C#", "SQL", "PHP", "Python", "C"],
+&#x20;   tools: ["Git", "GitHub", "VS Code"],
+&#x20;   cyberSecurity: [
+&#x20;     "Cyber Security", "Ethical Hacking", "Network Security", "Web Security",
+&#x20;     "Linux", "Kali Linux", "Nmap", "Wireshark", "Burp Suite", "OWASP", "SOC Fundamentals"
+&#x20;   ]
+&#x20; },
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql&theme=dark](https://skillicons.dev/icons?i=mongodb,mysql\&theme=dark)" />
-\</p>
+&#x20; interests: [
+&#x20;   "Cyber Security", "Ethical Hacking", "Network Security",
+&#x20;   "Web Application Security", "Linux Security", "SOC & Blue Team"
+&#x20; ],
 
-**Tools**
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,npm&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,npm\&theme=dark)" />
-\</p>
-
----
-
-## 🚀 About My Development Journey
-
-```javascript
-const Vishal = {
-    name: "Vishal Sharma",
-    education: "BCA Student",
-    role: "MERN Stack Developer",
-
-    skills: {
-        frontend: ["HTML", "CSS", "JavaScript", "React.js"],
-        backend: ["Node.js", "Express.js"],
-        database: ["MongoDB", "MySQL"],
-        tools: ["Git", "GitHub", "VS Code", "Postman"]
-    },
-
-    interests: [
-        "Full Stack Development",
-        "Web Development",
-        "REST API Development"
-    ],
-
-    currentlyLearning: "MERN Stack Development",
-
-    openToWork: true
+&#x20; status: "Learning & building Cyber Security skills",
+&#x20; openTo: "Cyber Security Internship / Fresher Opportunities"
 };
-```
+\`\`\`
 
----
+\---
 
-## 📊 GitHub Statistics
+\## 💻 Tech Stack
 
-\<div align="center">
+\*\*Languages, Web & Tools\*\*
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=vsharma953&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=vsharma953\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&icon_color=38BDF8\&text_color=FFFFFF)" width="100%" />
+[![Tech]\([https://skillicons.dev/icons?i=html,css,js,cs,dotnet,php,py,c,mysql,git,github,vscode,linux,kali&theme=dark&perline=7)\](https://skillicons.dev](https://skillicons.dev/icons?i=html,css,js,cs,dotnet,php,py,c,mysql,git,github,vscode,linux,kali\&theme=dark\&perline=7\)]\(https://skillicons.dev))
 
-\<br/>
+\*\*Cyber Security Tools\*\*
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vsharma953&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=vsharma953\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&text_color=FFFFFF)" width="100%" />
+![Nmap]\([https://img.shields.io/badge/Nmap-00ff9c?style=for-the-badge&logoColor=black](https://img.shields.io/badge/Nmap-00ff9c?style=for-the-badge\&logoColor=black))
+![Wireshark]\([https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white))
+![Burp Suite]\([https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge\&logo=burpsuite\&logoColor=white))
+![OWASP]\([https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white](https://img.shields.io/badge/OWASP-000000?style=for-the-badge\&logo=owasp\&logoColor=white))
+![Kali Linux]\([https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge\&logo=kalilinux\&logoColor=white))
 
-\<br/>
+\---
 
-\<img src="[https://streak-stats.demolab.com?user=vsharma953&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8](https://streak-stats.demolab.com?user=vsharma953\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8)" width="100%" />
-
-\</div>
-
----
-
-## 🏆 GitHub Trophies
+\## 📊 GitHub Stats
 
 \<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=vsharma953&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=10](https://github-profile-trophy.vercel.app/?username=vsharma953\&theme=algolia\&no-frame=true\&no-bg=true\&column=4\&margin-w=10)" width="100%" />
+![Stats]\([https://github-readme-stats.vercel.app/api?username=vsharma953&show_icons=true&theme=tokyonight&hide_border=true&title_color=00ff9c&icon_color=00ff9c](https://github-readme-stats.vercel.app/api?username=vsharma953\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=00ff9c\&icon_color=00ff9c))
+![Top Languages]\([https://github-readme-stats.vercel.app/api/top-langs/?username=vsharma953&layout=compact&theme=tokyonight&hide_border=true&title_color=00ff9c](https://github-readme-stats.vercel.app/api/top-langs/?username=vsharma953\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=00ff9c))
+
+![Streak]\([https://streak-stats.demolab.com/?user=vsharma953&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=vsharma953\&theme=tokyonight\&hide_border=true))
 
 \</div>
 
----
+\---
 
-## 🎯 Currently Learning
-
-| Technology | Focus                |
-| :--------- | :------------------- |
-| React.js   | Frontend Development |
-| Node.js    | Backend Development  |
-| Express.js | REST API Development |
-| MongoDB    | Database Management  |
-| MERN Stack | Full Stack Projects  |
-
----
-
-## 🤝 Connect With Me
+\## 🏆 GitHub Trophies
 
 \<div align="center">
 
-\<a href="[https://github.com/vsharma953](https://github.com/vsharma953)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://www.linkedin.com/in/vishal-sharma-0539a52b4/](https://www.linkedin.com/in/vishal-sharma-0539a52b4/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="mailto\:vs77755871\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
-
-\<br/>\<br/>
-
-**"Building the web, one project at a time."**
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0B1220&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0B1220\&height=100\&section=footer)" width="100%" />
+![Trophies]\([https://github-profile-trophy.vercel.app/?username=vsharma953&theme=nord&no-frame=true&no-bg=true&margin-w=8&column=7](https://github-profile-trophy.vercel.app/?username=vsharma953\&theme=nord\&no-frame=true\&no-bg=true\&margin-w=8\&column=7))
 
 \</div>
+
+\---
+
+\## 🎯 Currently Working On
+
+\| Focus Area | Status |
+\|------------|--------|
+\| 🔍 Network Scanning with Nmap | 🟢 Learning |
+\| 🌐 Web App Security (OWASP Top 10) | 🟢 Learning |
+\| 🦈 Packet Analysis with Wireshark | 🟢 Learning |
+\| 🛡️ SOC & Blue Team Fundamentals | 🟡 Exploring |
+
+\---
+
+\<div align="center">
+
+\### 🤝 Let's Connect & Learn Together!
+
+\*"Security is not a product, but a process."\*
+
+\</div>
+mern developer ke liye change kro
