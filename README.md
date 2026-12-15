@@ -1,6 +1,6 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:454545,100:20C5D0&height=180&section=header&text=Vishal%20Sharma&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=MERN%20Stack%20Developer%20%7C%20Full%20Stack%20Developer&descSize=16&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:454545,100:20C5D0\&height=180\&section=header\&text=Vishal%20Sharma\&fontSize=42\&fontColor=ffffff\&fontAlignY=40\&desc=MERN%20Stack%20Developer%20%7C%20Full%20Stack%20Developer\&descSize=16\&descAlignY=60)" width="100%"/>
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:454545,100:20C5D0&height=180&section=header&text=Vishal%20Sharma&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=MERN%20Stack%20Developer%20%7C%20Full%20Stack%20Developer&descSize=16&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:454545,100:20C5D0\&height=180\&section=header\&text=Vishal%20Sharma\&fontSize=42\&fontColor=ffffff\&fontAlignY=40\&desc=MERN%20Stack%20Developer%20%7C%20Full%20Stack%20Developer\&descSize=16\&descAlignY=60)" width="100%"/>
 
 # Vishal Sharma
 
