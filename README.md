@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,70:0F172A,100:06B6D4&height=220&section=header&text=Vishal%20Sharma&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=MERN%20%7C%20%20Software%20Development&descAlignY=58&descSize=18" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,70:0F172A,100:06B6D4&height=220&section=header&text=Vishal%20Sharma&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Mern%20%0%Stack%20Developer&descAlignY=58&descSize=18" width="100%">
 </p>
 
 # About Me
